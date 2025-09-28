@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: hsl(210, 30%, 6%);
+    color: hsl(0, 0%, 95%);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent hover:bg-accent/90 text-black font-semibold py-3 px-6 rounded-md transition-all duration-200 ease-out;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-muted text-text-primary border border-muted font-semibold py-3 px-6 rounded-md transition-all duration-200 ease-out;
+  }
+  
+  .card {
+    @apply bg-surface border border-muted rounded-lg p-6 shadow-card;
+  }
+  
+  .text-display {
+    @apply text-3xl font-bold;
+  }
+  
+  .text-heading {
+    @apply text-xl font-semibold;
+  }
+  
+  .text-body {
+    @apply text-base leading-6;
+  }
+}
